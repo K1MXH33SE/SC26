@@ -133,8 +133,8 @@
 }
 
 #button1 {
-    background-color: rgba(26, 20, 10, 0.853);
-    color: rgb(255, 255, 255);
+    background-color: #F2E2C8;
+    color: #2E0F15;
     padding: 15px 30px;
     border-radius: 8px;
     border: none;
@@ -256,8 +256,8 @@
     display: flex;
     align-items: center;
 
-    background: linear-gradient(rgba(35, 30, 18, 0.85), rgba(37, 39, 21, 0.75)), 
-                url('BACKGROUND_SCHEDULE.png');
+    background: linear-gradient(rgba(35, 30, 18, 0.615), rgba(37, 39, 21, 0.617)), 
+                url('https://pub-4f63af2903d549acab9532c21237c651.r2.dev/NICEPIC.png');
     background-size: cover;
     background-position: center;
 }
@@ -276,7 +276,7 @@
     justify-content: center;
     align-items: center;
     padding: 20px;
-    color: 2E0F15;
+    color: #2E0F15;
     background: transparent; 
 }
 
@@ -394,7 +394,7 @@
     height: 60px;
     
     /* CHANGED: Now matches your Deep Green theme instead of gradient */
-    background: #223120; 
+    background: #460715; /* dark red, was #223120 */
     
     border-radius: 50%;
     display: flex;
