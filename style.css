@@ -394,7 +394,7 @@
     height: 60px;
     
     /* CHANGED: Now matches your Deep Green theme instead of gradient */
-    background: #460715; /* dark red, was #223120 */
+    background: #0c0c0c; /* dark red, was #223120 */
     
     border-radius: 50%;
     display: flex;
